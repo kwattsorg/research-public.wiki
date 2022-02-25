@@ -21,7 +21,7 @@ network={
 EOF
 ```
 
-<img src="https://github.com/kwattsorg/research/blob/master/images/motioneye_setting_up_camera.jpg" width="600" height="300">
+<img src="https://github.com/kwattsorg/research-public/blob/master/images/motioneye_setting_up_camera.jpg" width="600" height="300">
 
 
     ssh pi@raspberry.local
@@ -119,7 +119,7 @@ Verify by running `avahi-browse -a` and `ssh pi@pants-motioneye`
 
 Install and authorize new node in my.zero-tier.com
 
-<img src="https://github.com/kwattsorg/research/blob/master/images/motioneye_zerotier-1.png" width="150" height="300">
+<img src="https://github.com/kwattsorg/research-public/blob/master/images/motioneye_zerotier-1.png" width="150" height="300">
 
 The new node should have a manual ip address, bridging enabled, and a manual route to the internal network we will be using as an access point.
 
@@ -132,7 +132,7 @@ Verify by connecting to the pi with the zero-tier address
 
 
 #### Cellular Modem
-<img src="https://github.com/kwattsorg/research/blob/master/images/motioneye_zte_modem.png" width="500" height="500">
+<img src="https://github.com/kwattsorg/research-public/blob/master/images/motioneye_zte_modem.png" width="500" height="500">
 
 Simply plugging it in should spin up a new interface, usb0. 
 Verify running `lsusb` and `ip link`
@@ -457,7 +457,7 @@ Go incognito turning off the ACT LED, PWR LED, and Ethernet LED
     dtparam=eth_led1=14
 
 To send when motion is detected over MQTT to Home Assistant
-![](https://github.com/kwattsorg/research/blob/master/images/motion-mqtt-binary_sensor.png)
+![](https://github.com/kwattsorg/research-public/blob/master/images/motion-mqtt-binary_sensor.png)
     
     sudo apt install -y mosquitto-clients 
     mosquitto_pub -h m16.cloudmqtt.com -p 13161 -u <user> -P <password> -t cameras/garage/motion -m ON
